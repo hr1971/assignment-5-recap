@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotline</title>
+    <!-- cdn -->
+     <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+
+    <header class="max-w-7xl mx-auto  flex justify-between items-center">
+        <div class="flex gap-2">
+            <img src="./assets/logo.png" alt="" class="w-14">
+            <h1 class="font-bold text-xl text-green-700">Emergency <br> Service</h1>
+        </div>
+
+        <div class="flex gap-3 items-center">
+            
+        <div class="bg-green-100 p-2 rounded-xl">
+            <span  id="heart-count">0 ❤️</span>
+        </div>
+        <div>
+            <span class="bg-green-100 p-2 rounded-xl" id="coin-count">100 🪙</span>
+        </div>
+        <div>
+            <span class="bg-green-500 p-2 rounded-xl" id="copy-count">0 Copy</span>
+        </div>
+        </div>
+
+    </header>
+
+    <!-- hero section  -->
+
+    <section class="w-full h-[239px] bg-[#034d36] flex p-2 flex-col   items-center text-center">
+
+        <img src="./assets/logo-dark.png" alt="" class="w-26 mb-1">
+        <h1 class="font-bold text-xl text-white mb-1">Emergency Service Directory</h1>
+
+        <p class="text-white">Government Emergency Services at Your Fingertip – A Project by  Government of the People’s Republic of Bangladesh</p>
+    </section>
+
+    <!-- service section -->
+
+    <section id="service-section" class="w-11/12 max-w-7xl mx-auto py-5 grid grid-cols-12 gap-9 bg-green-100">
+
+        <section class="col-span-9">
+
+            <div class="service-container grid grid-cols-3  gap-2 ">
+
+                         <div class="card bg-base-100 w-full sm:w-80 lg:w-full shadow-sm rounded-lg ">
+
+  <div class="flex justify-between items-center  w-full ">
+    <img
+      src="./assets/emergency.png"
+      alt=""
+      class="h-12 object-contain ml-6 mt-5 bg-red-100 rounded-lg p-2"/>
+   <span class="heart- mr-9 mt-5 text-xl">❤️</span>
+  </div>
+
+  <div class="card-body">
+    <h2 class="card-title font-bold service ">National Emergency Number</h2>
+    <p >National Emergency</p>
+    <p class="font-bold text-xl number">999</p>
+    <p class="bg-[#41ff6b1a] h-[35px] w-[40px] rounded-xl flex justify-center items-center">All</p>
+
+    <div class="card-actions justify-center">
+      <button class="btn rounded-lg text-gray-500 w-30 border-gray-300 copy-btn">
+        <i class="fa-regular fa-copy"></i> Copy
+      </button>
+      <button class="btn bg-green-500 rounded-lg text-white w-30 call-btn">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+</div>
+
+                         <div class="card bg-base-100 w-full sm:w-80 lg:w-full shadow-sm rounded-lg">
+  <div class="flex justify-between items-center  w-full">
+    <img
+      src="./assets/police.png"
+      alt=""
+      class="h-12 object-contain ml-6 mt-5 bg-red-100 rounded-lg p-2"/>
+   <span class="heart- mr-9 mt-5 text-xl">❤️</span>
+  </div>
+
+  <div class="card-body">
+    <h2 class="card-title font-bold service ">Police Helpline Number</h2>
+    <p >Police</p>
+    <p class="font-bold text-xl number">999</p>
+    <p class="bg-[#41ff6b1a] h-[35px] w-[40px] rounded-xl flex justify-center items-center">Police</p>
+
+    <div class="card-actions justify-center">
+      <button class="btn rounded-lg text-gray-500 w-30 border-gray-300 copy-btn">
+        <i class="fa-regular fa-copy"></i> Copy
+      </button>
+      <button class="btn bg-green-500 rounded-lg text-white w-30 call-btn">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+</div>
+                         <div class="card bg-base-100 w-full sm:w-80 lg:w-full shadow-sm rounded-lg">
+  <div class="flex justify-between items-center  w-full">
+    <img
+      src="./assets/fire-service.png"
+      alt=""
+      class="h-12 object-contain ml-6 mt-5 bg-red-100 rounded-lg p-2"/>
+   <span class="heart- mr-9 mt-5 text-xl">❤️</span>
+  </div>
+
+  <div class="card-body">
+    <h2 class="card-title font-bold service ">Fire Service Number</h2>
+    <p >fire-Service</p>
+    <p class="font-bold text-xl number">999</p>
+    <p class="bg-[#41ff6b1a] h-[35px] w-[40px] rounded-xl flex justify-center items-center">Fire</p>
+
+    <div class="card-actions justify-center">
+      <button class="btn rounded-lg text-gray-500 w-30 border-gray-300 copy-btn">
+        <i class="fa-regular fa-copy"></i> Copy
+      </button>
+      <button class="btn bg-green-500 rounded-lg text-white w-30 call-btn">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+</div> 
+
+
+                         <div class="card bg-base-100 w-full sm:w-80 lg:w-full shadow-sm rounded-lg">
+  <div class="flex justify-between items-center  w-full">
+    <img
+      src="./assets/emergency.png"
+      alt=""
+      class="h-12 object-contain ml-6 mt-5 bg-red-100 rounded-lg p-2"/>
+   <span class="heart- mr-9 mt-5 text-xl">❤️</span>
+  </div>
+
+  <div class="card-body">
+    <h2 class="card-title font-bold service ">National Emergency Number</h2>
+    <p >National Emergency</p>
+    <p class="font-bold text-xl number">999</p>
+    <p class="bg-[#41ff6b1a] h-[35px] w-[40px] rounded-xl flex justify-center items-center">All</p>
+
+    <div class="card-actions justify-center">
+      <button class="btn rounded-lg text-gray-500 w-30 border-gray-300 copy-btn">
+        <i class="fa-regular fa-copy"></i> Copy
+      </button>
+      <button class="btn bg-green-500 rounded-lg text-white w-30 call-btn">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+</div>
+                         <div class="card bg-base-100 w-full sm:w-80 lg:w-full shadow-sm rounded-lg">
+  <div class="flex justify-between items-center  w-full">
+    <img
+      src="./assets/emergency.png"
+      alt=""
+      class="h-12 object-contain ml-6 mt-5 bg-red-100 rounded-lg p-2"/>
+   <span class="heart- mr-9 mt-5 text-xl">❤️</span>
+  </div>
+
+  <div class="card-body">
+    <h2 class="card-title font-bold service ">National Emergency Number</h2>
+    <p >National Emergency</p>
+    <p class="font-bold text-xl number">999</p>
+    <p class="bg-[#41ff6b1a] h-[35px] w-[40px] rounded-xl flex justify-center items-center">All</p>
+
+    <div class="card-actions justify-center">
+      <button class="btn rounded-lg text-gray-500 w-30 border-gray-300 copy-btn">
+        <i class="fa-regular fa-copy"></i> Copy
+      </button>
+      <button class="btn bg-green-500 rounded-lg text-white w-30 call-btn">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+</div>
+
+                         <div class="card bg-base-100 w-full sm:w-80 lg:w-full shadow-sm rounded-lg">
+  <div class="flex justify-between items-center  w-full">
+    <img
+      src="./assets/emergency.png"
+      alt=""
+      class="h-12 object-contain ml-6 mt-5 bg-red-100 rounded-lg p-2"/>
+   <span class="heart- mr-9 mt-5 text-xl">❤️</span>
+  </div>
+
+  <div class="card-body">
+    <h2 class="card-title font-bold service ">National Emergency Number</h2>
+    <p >National Emergency</p>
+    <p class="font-bold text-xl number">999</p>
+    <p class="bg-[#41ff6b1a] h-[35px] w-[40px] rounded-xl flex justify-center items-center">All</p>
+
+    <div class="card-actions justify-center">
+      <button class="btn rounded-lg text-gray-500 w-30 border-gray-300 copy-btn">
+        <i class="fa-regular fa-copy"></i> Copy
+      </button>
+      <button class="btn bg-green-500 rounded-lg text-white w-30 call-btn">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+</div>
+
+
+                         <div class="card bg-base-100 w-full sm:w-80 lg:w-full shadow-sm rounded-lg">
+  <div class="flex justify-between items-center  w-full">
+    <img
+      src="./assets/emergency.png"
+      alt=""
+      class="h-12 object-contain ml-6 mt-5 bg-red-100 rounded-lg p-2"/>
+   <span class="heart- mr-9 mt-5 text-xl">❤️</span>
+  </div>
+
+  <div class="card-body">
+    <h2 class="card-title font-bold service ">National Emergency Number</h2>
+    <p >National Emergency</p>
+    <p class="font-bold text-xl number">999</p>
+    <p class="bg-[#41ff6b1a] h-[35px] w-[40px] rounded-xl flex justify-center items-center">All</p>
+
+    <div class="card-actions justify-center">
+      <button class="btn rounded-lg text-gray-500 w-30 border-gray-300 copy-btn">
+        <i class="fa-regular fa-copy"></i> Copy
+      </button>
+      <button class="btn bg-green-500 rounded-lg text-white w-30 call-btn">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+</div>
+                         <div class="card bg-base-100 w-full sm:w-80 lg:w-full shadow-sm rounded-lg">
+  <div class="flex justify-between items-center  w-full">
+    <img
+      src="./assets/emergency.png"
+      alt=""
+      class="h-12 object-contain ml-6 mt-5 bg-red-100 rounded-lg p-2"/>
+   <span class="heart- mr-9 mt-5 text-xl">❤️</span>
+  </div>
+
+  <div class="card-body">
+    <h2 class="card-title font-bold service ">National Emergency Number</h2>
+    <p >National Emergency</p>
+    <p class="font-bold text-xl number">999</p>
+    <p class="bg-[#41ff6b1a] h-[35px] w-[40px] rounded-xl flex justify-center items-center">All</p>
+
+    <div class="card-actions justify-center">
+      <button class="btn rounded-lg text-gray-500 w-30 border-gray-300 copy-btn">
+        <i class="fa-regular fa-copy"></i> Copy
+      </button>
+      <button class="btn bg-green-500 rounded-lg text-white w-30 call-btn">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+</div>
+                         <div class="card bg-base-100 w-full sm:w-80 lg:w-full shadow-sm rounded-lg">
+  <div class="flex justify-between items-center  w-full">
+    <img
+      src="./assets/emergency.png"
+      alt=""
+      class="h-12 object-contain ml-6 mt-5 bg-red-100 rounded-lg p-2"/>
+   <span class="heart- mr-9 mt-5 text-xl">❤️</span>
+  </div>
+
+  <div class="card-body">
+    <h2 class="card-title font-bold service ">National Emergency Number</h2>
+    <p >National Emergency</p>
+    <p class="font-bold text-xl number">999</p>
+    <p class="bg-[#41ff6b1a] h-[35px] w-[40px] rounded-xl flex justify-center items-center">All</p>
+
+    <div class="card-actions justify-center">
+      <button class="btn rounded-lg text-gray-500 w-30 border-gray-300 copy-btn">
+        <i class="fa-regular fa-copy"></i> Copy
+      </button>
+      <button class="btn bg-green-500 rounded-lg text-white w-30 call-btn">
+        <i class="fa-solid fa-phone"></i> Call
+      </button>
+    </div>
+  </div>
+</div>
+            </div>
+
+         
+
+        </section>
+
+        <div id="history-cart " class="bg-white col-span-3 border-2">
+            <div class=" p-5 rounded">
+                <h1>History List</h1>
+            </div>
+        </div>
+
+
+
+    </section>
+
+    
+</body>
+</html>
